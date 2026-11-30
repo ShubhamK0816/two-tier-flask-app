@@ -36,5 +36,19 @@ pipeline{
             }
         }
     }
-
+    post {
+    success {
+      emailtext(
+        subject: "Build Successful",
+        body: "Good News: Your build was successful!",
+        to: 'shubhamkulkarni857@gmail.com'
+      )
+    }
+    failure {
+        emailtext(
+        subject: "Build Failed",
+        body: "Bad News: Your build was Failed!",
+        to: 'shubhamkulkarni857@gmail.com'
+      )
+    }
 }
