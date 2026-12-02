@@ -9,7 +9,8 @@ pipeline{
         }
         stage("Trivy File System Scan"){
             steps{
-                sh "trivy fs --cache-dir /tmp/trivy-cache -o results.json ."
+                // sh "trivy fs --cache-dir /tmp/trivy-cache -o results.json ."
+                sh "trivy fs --cache-dir /tmp/trivy-cache ."
             }
         }
         stage("Build"){
