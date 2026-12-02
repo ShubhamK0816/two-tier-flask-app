@@ -14,7 +14,7 @@ pipeline{
         }
         stage("Test"){
             steps{
-                echo "testing jenkins"
+                echo "testing"
             }
         }
         stage("Push to Docker Hub"){
