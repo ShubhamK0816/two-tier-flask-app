@@ -41,7 +41,7 @@ pipeline{
             emailext (
                 subject: "Build Status: ${currentBuild.currentResult}",
                 body: "Check console output at ${env.BUILD_URL}",
-                to: "team@example.com"
+                to: "shubhamkulkarni857@gmail.com"
             )
         }
     }
