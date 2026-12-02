@@ -37,10 +37,12 @@ pipeline{
         }
     }
     post {
-    emailext (
-    subject: "Build Status: ${currentBuild.currentResult}",
-    body: "Check console output at ${env.BUILD_URL}",
-    to: "team@example.com"
-)
-}
+        always {
+            emailext (
+                subject: "Build Status: ${currentBuild.currentResult}",
+                body: "Check console output at ${env.BUILD_URL}",
+                to: "team@example.com"
+            )
+        }
+    }
 }
